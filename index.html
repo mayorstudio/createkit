@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CreateKit is a free toolkit for turning creative ideas into structured work.">
+  <title>CreateKit — Better thinking. Better creative work.</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#"><span class="brand-mark">C</span><span>CreateKit<small>CREATIVE WORKSPACE</small></span></a>
+      <p class="nav-label">WORKSPACE</p>
+      <button class="nav-item active" data-view="overview"><span>◫</span> Overview</button>
+      <button class="nav-item" data-view="brief"><span>▤</span> Creative brief</button>
+      <button class="nav-item" data-view="campaign"><span>✳</span> Campaign concepts</button>
+      <button class="nav-item" data-view="brand"><span>◈</span> Brand direction</button>
+      <button class="nav-item" data-view="content"><span>▦</span> Content planner</button>
+      <div class="sidebar-bottom"><span class="status-dot"></span> Free & open source <a href="https://github.com/mayorstudio" target="_blank" rel="noreferrer">GitHub ↗</a></div>
+    </aside>
+    <main class="main">
+      <header class="topbar"><span class="eyebrow">YOUR CREATIVE COMMAND CENTRE</span><span class="avatar">M</span></header>
+      <section id="overview" class="view active">
+        <div class="hero">
+          <div><p class="eyebrow">MAKE ROOM FOR BETTER IDEAS</p><h1>Turn the spark<br>into <em>something real.</em></h1><p class="hero-copy">A practical workspace for shaping creative thinking, building direction and bringing projects to life.</p></div>
+          <div class="hero-art"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="spark">✳</div><div class="art-note note-one">IDEA<br><b>→</b></div><div class="art-note note-two">MAKE<br><b>IT</b></div></div>
+        </div>
+        <div class="section-heading"><div><p class="eyebrow">START WITH A TOOL</p><h2>Your creative toolkit</h2></div><span class="muted">04 TOOLS AVAILABLE</span></div>
+        <div class="tool-grid">
+          <button class="tool-card" data-open="brief"><span class="tool-icon peach">▤</span><span class="card-kicker">01 / STRATEGY</span><strong>Creative brief</strong><span>Turn a loose request into a clear, actionable brief.</span><b class="card-arrow">↗</b></button>
+          <button class="tool-card" data-open="campaign"><span class="tool-icon lilac">✳</span><span class="card-kicker">02 / IDEATION</span><strong>Campaign concepts</strong><span>Shape campaign territories, hooks and executions.</span><b class="card-arrow">↗</b></button>
+          <button class="tool-card" data-open="brand"><span class="tool-icon lime">◈</span><span class="card-kicker">03 / IDENTITY</span><strong>Brand direction</strong><span>Define the visual and verbal character of a brand.</span><b class="card-arrow">↗</b></button>
+          <button class="tool-card" data-open="content"><span class="tool-icon blue">▦</span><span class="card-kicker">04 / PLANNING</span><strong>Content planner</strong><span>Build a practical, channel-ready content plan.</span><b class="card-arrow">↗</b></button>
+        </div>
+        <div class="bottom-note"><span>✦</span><p><strong>Good creative work starts with clear thinking.</strong><br>CreateKit helps you organise the thinking behind the work — before you open your design tools.</p></div>
+      </section>
+      <section id="tool-view" class="view">
+        <button class="back-link" id="back-home">← Back to overview</button>
+        <div class="tool-heading"><p class="eyebrow" id="tool-kicker">WORKSPACE / TOOL</p><h1 id="tool-title">Creative brief</h1><p id="tool-description" class="hero-copy"></p></div>
+        <form id="builder-form" class="builder-form">
+          <div id="form-fields" class="form-grid"></div>
+          <div class="form-actions"><button type="submit" class="primary-button">Build my draft <span>↗</span></button><button type="reset" class="secondary-button">Clear fields</button></div>
+        </form>
+        <section id="result-wrap" class="result-wrap hidden"><div class="result-head"><div><p class="eyebrow">YOUR WORKING DRAFT</p><h2 id="result-title">Your draft</h2></div><button id="copy-result" class="secondary-button">Copy draft</button></div><pre id="result" class="result"></pre><p class="helper">This is a structured starting point. Review and refine it with your project knowledge.</p></section>
+      </section>
+      <footer>CREATEKIT <span>BUILT FOR THE PEOPLE WHO MAKE THINGS.</span></footer>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
